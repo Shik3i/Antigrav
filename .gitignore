@@ -62,3 +62,6 @@ npm-debug.log*
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+# local build artifacts
+node_modules/
+*.tar
