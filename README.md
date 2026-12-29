@@ -184,6 +184,16 @@ Wichtig:
 - die SQLite-Datenbank kann so persistent gespeichert werden
 - produktive Secrets und API-Keys sollten **nicht fest in Compose-Dateien** gepflegt werden
 
+### Image-Verifikation
+
+Veröffentlichte Images tragen eine signierte [Artifact Attestation](https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations), die den Digest an dieses Repository und seinen Release-Workflow bindet:
+
+```bash
+gh attestation verify oci://ghcr.io/shik3i/antigrav:latest -R Shik3i/Antigrav
+```
+
+Ältere Tags wurden ohne Attestation veröffentlicht.
+
 
 ---
 
